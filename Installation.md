@@ -12,4 +12,14 @@ The website currently supports Ubuntu 16.04 and Centos 7 for production use. You
 
 4. Clone this repo with Git. `git clone https://github.com/AuburnACM/AUACM.git`
 
-5. CD to the folder `/../auacm/auacm/` and setup your virtual environment.
+5. CD to the folder `/../auacm/auacm/` and setup your virtual environment. Do this by executing the following commands:
+
+```
+pip install virtualenv
+virtualenv flask
+CFLAGS='-std=c99' ./flask/bin/pip install -r requirements.txt
+```
+
+6. Install npm with
+
+`npm install npm`
