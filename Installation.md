@@ -11,7 +11,7 @@ The website currently supports Ubuntu 16.04 and Centos 7 for production use. You
    1. [Install Steps](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-install-steps)
    2. [Packages Installed](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-packages-installed)
 
-3. [Setup Script Questions](https://github.com/AuburnACM/auacm/wiki/Installation#config-file)
+3. [Config File](https://github.com/AuburnACM/auacm/wiki/Installation#config-file)
 
 4. [Setup Script Questions](https://github.com/AuburnACM/auacm/wiki/Installation#setup-script-questions)
 
