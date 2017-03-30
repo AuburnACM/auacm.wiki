@@ -1,11 +1,17 @@
 The website currently supports Ubuntu 16.04 and Centos 7 for production use. You can use a Mac for development purposes, and Windows is not supported at all at this time.
 
 ## Table of Contents
-1. [Mac Development Installation](https://github.com/AuburnACM/auacm/wiki/Installation#mac-development-installation)
+1. [MacOS Development Installation](https://github.com/AuburnACM/auacm/wiki/Installation#macos-development-installation)
 
    1. [Install Steps](https://github.com/AuburnACM/auacm/wiki/Installation#macos-install-steps)
    2. [Packages Installed](https://github.com/AuburnACM/auacm/wiki/Installation#macos-packages-installed)
 
+2. [Ubuntu Development Installation](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-development-installation)
+
+   1. [Install Steps](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-install-steps)
+   2. [Packages Installed](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-packages-installed)
+
+3. [Setup Script Questions](https://github.com/AuburnACM/auacm/wiki/Installation#setup-script-questions)
 
 ***
 
@@ -27,6 +33,25 @@ The website currently supports Ubuntu 16.04 and Centos 7 for production use. You
 * [Angular Cli](https://cli.angular.io/)
 * [Python 3](https://www.python.org/)
 * [MySQL](https://www.mysql.com/)
+
+## Ubuntu Development Installation
+
+### Ubuntu Install Steps
+
+1. Clone this repo with Git. `git clone https://github.com/AuburnACM/AUACM.git`
+
+2. CD to the folder `/../auacm/setup/`
+
+3. Run the script `ubuntu_setup.sh` by executing the command `./ubuntu_setup.sh`. This script will walk you through setting up your development environment. It will ask you a few questions about setting up a config and the database. To see what the questions are asking specifically, see [below](https://github.com/AuburnACM/auacm/wiki/Installation#setup-script-questions)
+
+### Ubuntu Packages Installed
+
+* [Git](https://git-scm.com/)
+* [Node and NPM](https://nodejs.org/en/)
+* [Angular Cli](https://cli.angular.io/)
+* [Python 2 & 3](https://www.python.org/)
+* [MySQL](https://www.mysql.com/)
+* Zip and Unzip
 
 ## Setup Script Questions
 
