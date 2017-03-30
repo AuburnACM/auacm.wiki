@@ -1,25 +1,53 @@
 The website currently supports Ubuntu 16.04 and Centos 7 for production use. You can use a Mac for development purposes, and Windows is not supported at all at this time.
 
+## Table of Contents
+1. [Mac Development Installation](https://github.com/AuburnACM/auacm/wiki/Installation#mac-development-installation)
+
+   1. [Install Steps](https://github.com/AuburnACM/auacm/wiki/Installation#macos-install-steps)
+   2. [Packages Installed](https://github.com/AuburnACM/auacm/wiki/Installation#macos-packages-installed)
+
+
 ***
 
-## Mac Development Installation
+## MacOS Development Installation
 
-1. Make sure you have the latest Python 3 packages installed (including pip). You can download Python 3 for Mac over on their site [here](https://www.python.org/downloads/mac-osx/).
+### MacOS Install Steps
 
-2. Install Brew. `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+1. Clone this repo with Git. `git clone https://github.com/AuburnACM/AUACM.git`
 
-3. Install Git if you do not have it installed already. `brew install git`
+2. CD to the folder `/../auacm/setup/`
 
-4. Clone this repo with Git. `git clone https://github.com/AuburnACM/AUACM.git`
+3. Run the script `macos_setup.sh` by executing the command `./macos_setup.sh`. This script will walk you through setting up your development environment. It will ask you a few questions about setting up a config and the database. To see what the questions are asking specifically, see [below](https://github.com/AuburnACM/auacm/wiki/Installation#setup-script-questions)
 
-5. CD to the folder `/../auacm/auacm/` and setup your virtual environment. Do this by executing the following commands:
+### MacOS Packages Installed
 
-```
-pip install virtualenv
-virtualenv flask
-CFLAGS='-std=c99' ./flask/bin/pip install -r requirements.txt
-```
+* [Homebrew](https://brew.sh/)
+* [Git](https://git-scm.com/)
+* [Node and NPM](https://nodejs.org/en/)
+* [Angular Cli](https://cli.angular.io/)
+* [Python 3](https://www.python.org/)
+* [MySQL](https://www.mysql.com/)
 
-6. Install npm with
+## Setup Script Questions
 
-`npm install npm`
+### Database Questions
+
+1. `Create default MySQL acm user?` - This will create a new `acm` user in your MySQL database. If you have ran the script before, or already have the `acm` user, then you can say `n`.
+
+2. `Create empty database?` - If you say `y` to this, it will create a new `acm` database with no data in it. If you say `n`, then the data in `acm.sql` will be loaded into the database.
+
+3. `Create new AUACM admin?` - This asks if you want to create a new admin user for the website. There is already a default admin account called `admin` with the default password `password` that you may use instead of creating your own.
+
+4. `Create test database?` - This asks if you want to create a separate acm test database. It will backup the main database and load it into a new database called `acm_test`.
+
+5. `Do you want to reset the data directory?` - If you already have the `/../auacm/auacm/app/data` directory, you can reset it with the data inside the `data.zip` file.
+
+### Config Questions
+
+1. `Reset config file?` - If you already have the `/../auacm/auacm/app/config.py` file, this will reset it.
+
+1. `Enter a secret key:` - the key used for encrypting cookies.
+
+2. `Enter a test username:` - the username used for testing the problem data
+
+3. `Enter a test password:` - the password for the test user
