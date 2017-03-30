@@ -1,6 +1,6 @@
-#AUACM is glad to receive any and all help to make the site great.
+# AUACM is glad to receive any and all help to make the site great.
 
-##A few rules
+## A few rules
 
 1. All code must be reviewed by 1-2 AUACM organization members before being merged with master.*
 
