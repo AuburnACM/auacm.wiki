@@ -11,7 +11,9 @@ The website currently supports Ubuntu 16.04 and Centos 7 for production use. You
    1. [Install Steps](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-install-steps)
    2. [Packages Installed](https://github.com/AuburnACM/auacm/wiki/Installation#ubuntu-packages-installed)
 
-3. [Setup Script Questions](https://github.com/AuburnACM/auacm/wiki/Installation#setup-script-questions)
+3. [Setup Script Questions](https://github.com/AuburnACM/auacm/wiki/Installation#config-file)
+
+4. [Setup Script Questions](https://github.com/AuburnACM/auacm/wiki/Installation#setup-script-questions)
 
 ***
 
@@ -52,6 +54,25 @@ The website currently supports Ubuntu 16.04 and Centos 7 for production use. You
 * [Python 2 & 3](https://www.python.org/)
 * [MySQL](https://www.mysql.com/)
 * Zip and Unzip
+
+## Config File
+
+Since we don't want to share config files (that's bad), you should create your
+own `config.py` file if you haven't already. If you run one of the setup scripts, the config file
+will be generated for you. There are a few things you should drop in there. A good config file looks like this:
+
+```py
+# This file holds constants for configuration.
+# DO NOT EXPOSE THIS TO GITHUB.
+DEBUG = True
+SECRET_KEY = 'developement key'
+DATA_FOLDER = '/Path/to/your/clone/auacm/auacm/app/data'
+TEMP_DIRECTORY = '/Path/to/your/clone/auacm/auacm/temp'
+
+TEST_USERNAME = 'will'
+TEST_PASSWORD = 'password'
+```
+Your `config.py` file belongs in the `auacm/auacm/app` directory.
 
 ## Setup Script Questions
 
