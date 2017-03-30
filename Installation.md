@@ -1,4 +1,4 @@
-The website currently supports Ubuntu 16.04 and Centos 7 for production use. You can use a Mac for development purposes, and Windows is not supported at all at this time.
+The website currently supports Ubuntu 16.04 and Centos 7 for production use. You may use MacOS or Ubuntu for development purposes, but Windows is not supported at all at this time.
 
 ## Table of Contents
 1. [MacOS Development Installation](https://github.com/AuburnACM/auacm/wiki/Installation#macos-development-installation)
